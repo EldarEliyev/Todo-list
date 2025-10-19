@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  todo_celery:
+    volumes:
+      - ./todo_project:/app
+    environment:
+      - PYTHONUNBUFFERED=1
+      - PYTHONHTTPSVERIFY=0
